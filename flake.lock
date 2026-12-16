@@ -283,11 +283,11 @@
         "pre-commit-hooks": "pre-commit-hooks"
       },
       "locked": {
-        "lastModified": 1797360943,
-        "narHash": "sha256-TA8TSaT7vWdV55xCrvrAHoYjqq9IwtOgpdZA/KswBFw=",
+        "lastModified": 1797424534,
+        "narHash": "sha256-ze/dGK15Ex6QywNoaEi5aPXotj5HTOdcH/aoZPYrIYg=",
         "owner": "nix-community",
         "repo": "crate2nix",
-        "rev": "818918edf0cbd48866a90d2502e343abab0d6b1c",
+        "rev": "6ca1c0cb51d9e863f22ad74c39a945e222e0cb1a",
         "type": "github"
       },
       "original": {
@@ -2707,11 +2707,11 @@
         "tatara-lisp": "tatara-lisp"
       },
       "locked": {
-        "lastModified": 1797387225,
-        "narHash": "sha256-MYejCM3Ie2mHH2clXDir6BzmdJhS8J5E1pX15cBDV1A=",
+        "lastModified": 1797413529,
+        "narHash": "sha256-TKRC9v5zqKS2eY8xJeArOcenHHfTRn8/V093bYJxUZs=",
         "owner": "pleme-io",
         "repo": "substrate",
-        "rev": "2aee119b76de5677d7d0b77396ebac5fa0c20cb2",
+        "rev": "20ae142b49730f2935eb569d34f3af6ff926e9ce",
         "type": "github"
       },
       "original": {
